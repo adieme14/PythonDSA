@@ -1,5 +1,5 @@
-""" 
-    Product of Array Except Self - Brute Force
+""" Leetcode 238: Product of Array Except Self
+    Solution using brute force approach
     Time Complexity: O(N^2)
     Space Complexity: O(N) for the result array 
 """
@@ -17,7 +17,6 @@ def product_except_self_bf(nums):
                 result[i] *= nums[j]
 
     return result
-
 
 """
     solution using prefix and suffix products
@@ -74,7 +73,6 @@ def productExceptSelfOptimized(nums):
         suffix_product *= nums[i]
 
     return result
-
 
 if __name__ == "__main__":
     nums = [1, 2, 3, 4]
