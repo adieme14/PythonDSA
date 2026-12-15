@@ -4,7 +4,7 @@
     Space Complexity: O(N) for the result array
 '''
   
-def smallerNumbersThanCurrent(arr):
+def smallerNumbersThanCurrentBf(arr):
     res = []
     # Loop through each number in the list
     for i in range (len(arr)):
@@ -46,5 +46,5 @@ def smallerNumbersThanCurrent(arr):
 if __name__ == "__main__":
     nums = [8,1,2,2,3]
     
-    print(smallerNumbersThanCurrent(nums))
+    print(smallerNumbersThanCurrentBf(nums))
     
